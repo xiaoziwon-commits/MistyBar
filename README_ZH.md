@@ -14,7 +14,9 @@
 
 ---
 
-> **效果预览**：*(录好 10 秒桌面演示 GIF 后放入 `assets/demo.gif`，即可用 `![MistyBar 演示](assets/demo.gif)` 展示)*
+<p align="center">
+  <img src="assets/demo.gif" alt="MistyBar 实录演示" width="840" />
+</p>
 
 ## 为什么做 MistyBar？
 
