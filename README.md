@@ -14,7 +14,9 @@
 
 ---
 
-> **Preview**: *(Record a short 10-second desktop video or GIF, place it at `assets/demo.gif`, and display it here with `![MistyBar Demo](assets/demo.gif)`.)*
+<p align="center">
+  <img src="assets/demo.gif" alt="MistyBar Live Demo" width="840" />
+</p>
 
 ## Why MistyBar?
 
